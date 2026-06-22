@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="header">
+    <div class="header__logo">
+      <span class="header__logo-text">Victor's Space</span>
+    </div>
+    <nav class="header__nav">
+      <ul class="header__list">
+        <li class="header__item"><a href="#home" class="header__link">Home</a></li>
+        <li class="header__item"><a href="#skills" class="header__link">Skills</a></li>
+        <li class="header__item"><a href="#projects" class="header__link">Projects</a></li>
+        <li class="header__item"><a href="#about" class="header__link">About</a></li>
+        <li class="header__item"><a href="#contact" class="header__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+
+    <section id="home" class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Hi, I'm a Developer</h1>
+        <p class="hero__subtitle">Building clean, functional web solutions.</p>
+        <a href="#projects" class="hero__button">View Work</a>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <h2 class="skills-section__title">My Skillset</h2>
+      
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-card__icon"><i class="fa-brands fa-html5"></i></div>
+          <h3 class="skill-card__name">HTML5 & CSS3</h3>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon"><i class="fa-brands fa-sass"></i></div>
+          <h3 class="skill-card__name">Sass / SCSS</h3>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon"><i class="fa-brands fa-js"></i></div>
+          <h3 class="skill-card__name">JavaScript</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <h2 class="projects-section__title">Featured Projects</h2>
+      
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="./assets/images/portfolio.png" alt="Task Management App" class="project-card__image">
+          <div class="project-card__content">
+            <h3 class="project-card__title">My Porfolio</h3>
+            <p class="project-card__description">A portfolio built using HTML/CSS, BEM methodology and advanced Sass mixins.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="./assets/images/cafe menu.png" alt="Cafe Website" class="project-card__image">
+          <div class="project-card__content">
+            <h3 class="project-card__title">Cafe Menu Layout</h3>
+            <p class="project-card__description">A responsive menu and review grid utilizing CSS flexbox layouts.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-section__container">
+        <h2 class="about-section__title">About Me</h2>
+        <div class="about-section__content">
+          <p class="about-section__text">
+            Hi I'm Victor, an experienced customer support consultant transitioning to tech based in Melbourn, Australia. Currently under-going full-time coding training with _Nology, learning all things to be a developer.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contact" class="footer">
+    <h2 class="footer__title">Get In Touch</h2>
+    <p class="footer__text">Let's build something amazing together.</p>
+    <div class="footer__socials">
+      <a href="https://www.github.com/NewbieVK" target="_blank" rel="noopener noreferrer" class="footer__icon"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/tfkwokvictor/" target="_blank" rel="noopener noreferrer" class="footer__icon"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+    <p class="footer__copyright">&copy; Built in HTML & SCSS in 2026 by Victor Kwok. All rights reserved.</p>
+  </footer>
+    
+</body>
+</html>
